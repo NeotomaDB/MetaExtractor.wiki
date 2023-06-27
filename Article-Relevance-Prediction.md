@@ -1,0 +1,1 @@
+This page points out where article relevance related info is found in the repo.
