@@ -1,1 +1,0 @@
-Welcome to the MetaExtractor wiki! This serves as the hub to guide ongoing development of the project and provide a central place where main tasks are introduced and point you to the right spot to find more details within the repository.
