@@ -1,6 +1,6 @@
 This page contains relevant info for entity extraction model training and development.
 
-# Data Labelling
+## Data Labelling
 
 Instructions on how to setup LabelStudio using Huggingface spaces can be found here: [LabelStudio README](https://github.com/NeotomaDB/MetaExtractor/blob/main/src/entity_extraction/LabelStudio_README.md)
 
@@ -11,11 +11,11 @@ To begin labelling data the recommended process is:
 
 For detailed instructions on how to perform the data labelling see the latter part of the [LabelStudio README](https://github.com/NeotomaDB/MetaExtractor/blob/main/src/entity_extraction/LabelStudio_README.md).
 
-# Model Training
+## Model Training
 
 To train the named entity recognition (NER) model see the instructions for both the spaCy training process and the HuggingFace training setup.
 
-# Model Retraining
+## Model Retraining
 
 After articles with extracted entities have been reviewed follow the following steps to retrain the NER models and follow on steps:
 
