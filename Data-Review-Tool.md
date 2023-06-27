@@ -2,7 +2,7 @@ This page provides relevant info on using and developing the MetaExtractor Data 
 
 ## Launching the Review Tool
 
-TODO: Either point to where this is detailed or copy/paste here
+Build the `metaextractor-data-review-tool` docker image using the instructions found here [Data Review Tool Docker](https://github.com/NeotomaDB/MetaExtractor/blob/main/docker/data-review-tool/README.md)
 
 ## Data Review Tool Development
 
