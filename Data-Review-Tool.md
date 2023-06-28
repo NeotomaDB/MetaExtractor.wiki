@@ -2,7 +2,7 @@ This page provides relevant info on using and developing the MetaExtractor Data 
 
 ## Launching the Review Tool
 
-Build the `metaextractor-data-review-tool` docker image using the instructions found here: [Data Review Tool Docker Instructions](https://github.com/NeotomaDB/MetaExtractor/blob/main/docker/data-review-tool/README.md)
+To launch the `metaextractor-data-review-tool` docker image using the instructions found here: [Data Review Tool Docker Instructions](https://github.com/NeotomaDB/MetaExtractor/blob/main/docker/data-review-tool/README.md)
 
 Instructions for how to use the image can be found on the `/about` page of the app, or [Data Review Tool Usage Instructions](https://github.com/NeotomaDB/MetaExtractor/blob/main/src/data_review_tool/README.md)
 
@@ -11,4 +11,4 @@ Instructions for how to use the image can be found on the `/about` page of the a
 Special Environments:
 * LOG_LEVEL - Currently the log level of the app is set to `DEBUG`, to change to a different level such as `INFO`, this environment variable can be changed here: [Dockerfile](https://github.com/NeotomaDB/MetaExtractor/blob/dev/docker/data-review-tool/Dockerfile)
 
-TODO: Docker image building info and/or uploading to HF spaces or docker hub if applicable
+Build the `metaextractor-data-review-tool` docker image using the instructions found here: [Data Review Tool Docker Instructions](https://github.com/NeotomaDB/MetaExtractor/blob/main/docker/data-review-tool/README.md)
